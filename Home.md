@@ -30,7 +30,8 @@ Welcome to the renpy wiki!
 - https://www.renpy.org/doc/html/trans_trans_python.html
 
 ### References
-- https://lemmasoft.renai.us/forums/viewtopic.php?t=27844
+- https://lemmasoft.renai.us/forums/viewtopic.php?t=27844 (automatic image definition)
+- https://lemmasoft.renai.us/forums/viewtopic.php?f=51&t=39572 (for coders)
 
 ## Projects
 
