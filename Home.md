@@ -23,6 +23,7 @@ Welcome to the renpy wiki!
 ### Python
 
 - https://www.renpy.org/doc/html/python.html
+- https://www.renpy.org/doc/html/trans_trans_python.html
 
 ### References
 - https://lemmasoft.renai.us/forums/viewtopic.php?t=27844
