@@ -1,5 +1,9 @@
 Welcome to the renpy wiki!
 
+## Core
+
+- https://www.renpy.org/doc/html/store_variables.html
+
 ## Dialogue
 
 - https://www.renpy.org/doc/html/dialogue.html
