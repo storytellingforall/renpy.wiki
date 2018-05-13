@@ -20,4 +20,9 @@ Welcome to the renpy wiki!
 
 ## Automation
 
+### Python
+
+- https://www.renpy.org/doc/html/python.html
+
+### References
 - https://lemmasoft.renai.us/forums/viewtopic.php?t=27844
