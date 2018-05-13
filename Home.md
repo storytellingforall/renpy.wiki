@@ -27,3 +27,7 @@ Welcome to the renpy wiki!
 
 ### References
 - https://lemmasoft.renai.us/forums/viewtopic.php?t=27844
+
+## Projects
+
+- https://github.com/koroshiya/renpy-image-definer/
