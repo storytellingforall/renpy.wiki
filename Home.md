@@ -8,6 +8,10 @@ Welcome to the renpy wiki!
 
 - https://www.renpy.org/doc/html/dialogue.html
 
+## GUI
+
+- https://www.renpy.org/doc/html/gui.html
+
 ## Menus
 
 - https://www.renpy.org/doc/html/quickstart.html#menus-labels-and-jumps
