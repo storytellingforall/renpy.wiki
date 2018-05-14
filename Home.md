@@ -3,6 +3,8 @@ Welcome to the renpy wiki!
 ## Core
 
 - https://www.renpy.org/doc/html/store_variables.html
+- https://www.renpy.org/doc/html/statement_equivalents.html
+- https://www.renpy.org/doc/html/label.html
 
 ## Dialogue
 
